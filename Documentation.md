@@ -12,7 +12,7 @@ Useful functionality implemented in the ETK modules include:
 
 ## Checklist to Implement and Modify ETK Modules
 ### Basic Implementation
-* CSS script: insert via Qualtrics Look & Feel tab  Advanced Options  Add Custom CSS.  Insert the CSS code into the editor
+* CSS script: insert via Qualtrics Look & Feel tab > Advanced Options > Add Custom CSS.  Insert the CSS code into the editor
 * HTML script: Create a Qualtrics question, Descriptive Text is often the best option.  Clicking on the question text will allow one to edit the question via a series of tabs.  Choose the HTML View tab and insert the HTML script.
 * JavaScript code: Select the cog wheel to the left of the Qualtrics Question and choose Add JavaScript.  Insert the JavaScript code into the editor.  
 
