@@ -28,6 +28,7 @@ ETK was developed by the Data Science at Scale Team, Los Alamos National Laborat
 
 The icon for this project was downloaded from The Noun Project (www.nounproject.comr), and was created by Delwar Hossain.
 
-This wiki replaces the deprecated etklab.org website.
+# Disclaimer
+This wiki replaces the deprecated www.etklab.org website.  This project is no longer under active development and we cannot guarantee that demo links will remain active.  
 
 
