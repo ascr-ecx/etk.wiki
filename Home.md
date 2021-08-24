@@ -24,7 +24,7 @@ If you use ETK for an evaluation study, we ask that you please cite our paper: @
 
 Funding for this project created under a grant from the US Department of Energy, Office of Science, Advanced Scientific Research Computing (Dr. Lucy Nowell, Program Manager).
 
-ETK was developed by the Data Science at Scale Team, Los Alamos National Laboratory and the University of Texas at Austin.  This project is part of the ECX Collaboration:  the University of Texas at Austin, Los Alamos National Laboratory, the University of New Hampshire, and Virginia Tech University. 
+ETK was developed by the Data Science at Scale Team, Los Alamos National Laboratory and the University of Texas at Austin.  This project is part of the [ECX Collaboration](https://github.com/ascr-ecx):  the University of Texas at Austin, Los Alamos National Laboratory, the University of New Hampshire, and Virginia Tech University. 
 
 The icon for this project was downloaded from The Noun Project (www.nounproject.comr), and was created by Delwar Hossain.
 
