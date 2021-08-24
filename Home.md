@@ -8,13 +8,13 @@ The ETK may not be able to design a user study for you.  But once you have an ex
 
 Currently, there are seven modules:
 
-*     Two-alternative Forced Choice – a two alternative forced choice method
-*     Method of Adjustment – a method of adjustment method that cycles through a carousel of image to find a threshold point
-*     Sliding Method of Adjustment — a variant on the method of adjustment, it cycles through the carousel of images showing two at a time to find the threshold point
-*     Round Robin Comparison – a round robin comparison method
-*     Compare Two Arrays – a method that compares each image in an array to its counterpart in a second array; could be used as a 2AFC variant or to hard-code specific comparisons
-*     Click Counting – a simple script to count the number of times an image is clicked.
-*     KeyTask – a script that displays a stimuli image along with a set of answer keys; keys can be coded by color or by name
+* Two-alternative Forced Choice – a two alternative forced choice method
+* Method of Adjustment – a method of adjustment method that cycles through a carousel of image to find a threshold point
+* Sliding Method of Adjustment — a variant on the method of adjustment, it cycles through the carousel of images showing two at a time to find the threshold point
+* Round Robin Comparison – a round robin comparison method
+* Compare Two Arrays – a method that compares each image in an array to its counterpart in a second array; could be used as a 2AFC variant or to hard-code specific comparisons
+* Click Counting – a simple script to count the number of times an image is clicked.
+* KeyTask – a script that displays a stimuli image along with a set of answer keys; keys can be coded by color or by name
 
 ## Citation
 
