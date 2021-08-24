@@ -23,7 +23,7 @@ Useful functionality implemented in the ETK modules include:
 * Within the Qualtrics Survey Flow, create the list of Qualtrics Embedded Data output variables.  This list needs to appear in the Survey Flow before the question with the ETK module.  Default names assumed in the JavaScript are n* (names) and c* (participant choice).  If the user prefers other names, this will need to be updated in the JavaScript and reflected in the Survey Flow names.  Also create the AllOneSide variable.
 
 ### Possible Modifications
-* Change the Qualtrics “next question” button from the default >> to (for example) SUBMIT>> by using the Look & Feel tab  Next Button Text.  
+* Change the Qualtrics “next question” button from the default >> to (for example) SUBMIT>> by using the Look & Feel tab and Next Button Text.  
 * For studies with multiple conditions that may require multiple Qualtrics questions, one may need to add additional Embedded Data output variables, changing the names in the JavaScript for each question and in the Survey Flow.  Presentation and randomization of multiple questions within a full Qualtrics survey would need to be implemented by the user within the Survey Flow.  
 
 ### Qualtric Image Server Tip
